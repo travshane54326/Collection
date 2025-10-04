@@ -1,0 +1,17 @@
+{
+  "name": "Bangbros",
+  "symbol": "BANG",
+  "description": "Your collection description goes here",
+  "image": "https://gateway.irys.xyz/J75oTnZaaccNCoVQ5HZ8cA1jpB812Mkjf15XbJ7bR1N7",
+  "external_url": "",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://gateway.irys.xyz/AxsxjJkEudMJLF8FJdDpXTmWEDhbjCYVki21zEyjL19v",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
